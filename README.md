@@ -16,7 +16,7 @@ A menu-driven Python portfolio management tool that computes investment totals a
 
 ## How to Run
 ```bash
-git clone https://github.com
+git clone https://github.com/kenenisabebe15-sudo/CodeAlpha_StockPortfolioTracker.git
 cd CodeAlpha_StockPortfolioTracker
 python stock_tracker.py
 ```
